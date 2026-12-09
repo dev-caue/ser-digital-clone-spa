@@ -1,1 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
+@import "vendor/reset-css.css";
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--dark);
+  text-align: center;
+  margin: 0;
+
+  background-image:
+    radial-gradient(circle at left top, rgb(142 173 213 / .3), transparent 400px),
+    radial-gradient(circle at right center, rgb(142 173 213 / .3), transparent 400px);
+}
