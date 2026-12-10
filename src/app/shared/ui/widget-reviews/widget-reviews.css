@@ -1,7 +1,15 @@
-.content-wrapper-center {
-  padding: 3rem 1rem 2rem;
-  max-width: 67.25rem;
-  margin: auto;
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 1em;
+  background-color: var(--color-brand-primary);
+  border-radius: 5px;
+  color: var(--color-background-primary);
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: var(--color-text-secondary);
 }
 
 .imagem {
@@ -13,7 +21,7 @@ img {
 }
 
 .testemunho {
-  background-color: var(--gray);
+  background-color: var(--color-background-secondary);
   border-radius: 5px;
   padding: 1rem;
 
@@ -26,7 +34,7 @@ img {
 }
 
 .contato {
-  background-color: var(--gray);
+  background-color: var(--color-background-secondary);
   border-radius: 5px;
   padding: 1rem;
   margin-top: 4rem;

@@ -40,14 +40,14 @@ nav a {
   display: inline-block;
   text-decoration: none;
   padding: 1em;
-  background-color: var(--primary-color);
+  background-color: var(--color-brand-primary);
   border-radius: 5px;
-  color: var(--light);
+  color: var(--color-background-primary);
 }
 
 .btn:hover,
 .btn:focus {
-  background-color: var(--primary-color-dark);
+  background-color: var(--color-text-secondary);
 }
 
 .hide {

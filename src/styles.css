@@ -1,24 +1,17 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import "vendor/reset-css.css";
+@import "styles/design-tokens.css";
 
 body {
   font-family: 'Inter', sans-serif;
-  color: var(--dark);
+  color: var(--color-text-primary);
   text-align: center;
   margin: 0;
 
   background-image:
     radial-gradient(circle at left top, rgb(142 173 213 / .3), transparent 400px),
     radial-gradient(circle at right center, rgb(142 173 213 / .3), transparent 400px);
-}
-
-:root {
-  --dark: #272D38;
-  --light: #FFF;
-  --primary-color: #8EADD5;
-  --primary-color-dark: #3f3f3f;
-  --gray: #F6F8FC;
 }
 
 .content-wrapper-center {

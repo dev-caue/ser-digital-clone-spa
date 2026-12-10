@@ -1,3 +1,27 @@
-root {
+:root {
+  /*primitive tokens*/
+  /*Neutral*/
+  --color-neutral-0: #FFFFFF;
+  --color-neutral-50: #F6F8FC;
+  --color-neutral-800: #3F3F3F;
+  --color-neutral-900: #272D38;
 
+  /*Primary*/
+  --color-primary-400: #8EADD5;
+
+
+  /*semantic tokens*/
+  /* Text */
+  --color-text-primary: var(--color-neutral-900);
+  --color-text-secondary: var(--color-neutral-800);
+
+  /* Background */
+  --color-background-primary: var(--color-neutral-0);
+  --color-background-secondary: var(--color-neutral-50);
+
+  /* Brand */
+  --color-brand-primary: var(--color-primary-400);
+
+
+  /*component tokens*/
 }
