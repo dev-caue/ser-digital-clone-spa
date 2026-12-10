@@ -1,0 +1,81 @@
+.imagem {
+  text-align: center;
+}
+
+img {
+  max-width: 100%;
+}
+
+.testemunho {
+  background-color: var(--gray);
+  border-radius: 5px;
+  padding: 1rem;
+
+  container: testemunhoCard / inline-size;
+}
+
+.testemunho_thumb {
+  width: 8.125rem;
+  height: 8.125rem;
+}
+
+.contato {
+  background-color: var(--gray);
+  border-radius: 5px;
+  padding: 1rem;
+  margin-top: 4rem;
+}
+
+.contato_image {
+  display: none;
+}
+
+.hero,
+.brands,
+.branding,
+.testemunhos,
+.contato {
+  margin-top: 6rem;
+  margin-bottom: 6rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: .5rem;
+  grid-auto-flow: dense;
+}
+
+.row.testemunhos_wrapper {
+  row-gap: 3rem;
+}
+
+.row.contato {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.contato_title {
+  margin-top: 0;
+}
+
+.row>.sm-12 {
+  grid-column: 1 / -1;
+}
+
+.testemunho_card {
+  display: flex;
+  /* align-items: center; */
+  gap: 1rem;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+
+@container testemunhoCard (min-width: 42.187em) {
+  .testemunho_card {
+    flex-direction: row;
+    text-align: left;
+  }
+}

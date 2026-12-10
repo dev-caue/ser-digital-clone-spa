@@ -1,0 +1,109 @@
+.imagem {
+  text-align: center;
+}
+
+img {
+  max-width: 100%;
+}
+
+.hide {
+  position: absolute;
+  clip: rect(1px, 1px, 1px, 1px);
+  padding: 0;
+  border: 0;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+}
+
+.hero,
+.brands,
+.branding,
+.testemunhos,
+.contato {
+  margin-top: 6rem;
+  margin-bottom: 6rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: .5rem;
+  grid-auto-flow: dense;
+}
+
+.row>.sm-12 {
+  grid-column: 1 / -1;
+}
+
+
+@media screen and (min-width: 46.25em) {
+
+  body {
+    text-align: left;
+  }
+
+  h1 {
+    font-size: 3.625rem;
+  }
+
+  h2 {
+    font-size: 2.875rem;
+  }
+
+  .header {
+    align-items: center;
+  }
+
+  .menu-btn,
+  .menu-icon {
+    display: none;
+  }
+
+  .header-menu {
+    /* display: block; */
+    margin: 0;
+  }
+
+  .header-menu li {
+    display: inline-block;
+    margin-left: 1.75rem;
+  }
+
+  .header-menu a {
+    padding: 1rem;
+  }
+
+  .contato_image {
+    display: block;
+    text-align: center;
+  }
+
+  .row {
+    gap: 1rem;
+  }
+
+  .row>.md-3 {
+    grid-column: span 3;
+  }
+
+  .row>.md-4 {
+    grid-column: span 4;
+  }
+
+  .row>.md-6 {
+    grid-column: span 6;
+  }
+
+  .row>.md-9 {
+    grid-column: span 9;
+  }
+
+  .row>.md-1-6 {
+    grid-column: 1 / 7;
+  }
+
+  .row>.md-7-12 {
+    grid-column: 7 / 13;
+  }
+}

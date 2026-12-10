@@ -1,0 +1,34 @@
+img {
+  max-width: 100%;
+}
+
+.brands {
+  text-align: center;
+}
+
+.brands h2 {
+  font-size: 1rem;
+  font-weight: lighter;
+  color: #667085;
+}
+
+.brands ul {
+  list-style-type: none;
+  padding: 0;
+  background-color: var(--gray);
+  border-radius: 5px;
+  padding: 1em;
+
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+}
+
+.hero,
+.brands,
+.branding,
+.testemunhos,
+.contato {
+  margin-top: 6rem;
+  margin-bottom: 6rem;
+}

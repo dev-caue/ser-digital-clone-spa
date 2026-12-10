@@ -1,8 +1,13 @@
 import { Component, signal } from '@angular/core';
-import { Components } from './components/components';
+import { MainLayout } from './layout/main-layout/main-layout';
+import { HeroCarousel } from './pages/home/components/hero-carousel/hero-carousel';
+import { Brands } from './pages/home/components/brands/brands';
+import { ContentSection } from './pages/home/components/content-section/content-section';
+import { WidgetReviews } from './shared/ui/widget-reviews/widget-reviews';
+import { FooterLayout } from './layout/footer-layout/footer-layout';
 
 @Component({
-  imports: [Components],
+  imports: [MainLayout, HeroCarousel, Brands, ContentSection, WidgetReviews, FooterLayout],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

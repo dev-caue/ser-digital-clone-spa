@@ -11,3 +11,17 @@ body {
     radial-gradient(circle at left top, rgb(142 173 213 / .3), transparent 400px),
     radial-gradient(circle at right center, rgb(142 173 213 / .3), transparent 400px);
 }
+
+:root {
+  --dark: #272D38;
+  --light: #FFF;
+  --primary-color: #8EADD5;
+  --primary-color-dark: #3f3f3f;
+  --gray: #F6F8FC;
+}
+
+.content-wrapper-center {
+  padding: 3rem 1rem 2rem;
+  max-width: 67.25rem;
+  margin: auto;
+}
